@@ -42,7 +42,7 @@
   }
  ],
  "sources": [
-  "Engineering/RTO-144/M490B/M490B.rto144.json"
+  "WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M490B-Input-Module/PINOUTS/M490B.rto144.json"
  ],
  "pins": [
   {
@@ -167,6 +167,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M490B/M490B.rto144.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M490B-Input-Module/PINOUTS/M490B.rto144.json"
  }
 }
